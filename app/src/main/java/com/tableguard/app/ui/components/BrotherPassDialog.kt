@@ -66,7 +66,8 @@ fun BrotherPassDialog(
     onVerify: (String) -> Boolean,
     onSuccess: () -> Unit,
     onDismiss: () -> Unit,
-    dismissible: Boolean = true
+    dismissible: Boolean = true,
+    extraContent: (@Composable () -> Unit)? = null
 ) {
     var input by remember { mutableStateOf("") }
     var errorText by remember { mutableStateOf<String?>(null) }
@@ -123,6 +124,8 @@ fun BrotherPassDialog(
                     style = TableGuardTextStyles.BodyMuted,
                     color = TextSecondary
                 )
+
+                extraContent?.invoke()
 
                 OutlinedTextField(
                     value = input,

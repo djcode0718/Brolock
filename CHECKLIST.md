@@ -54,7 +54,7 @@
   - [x] Back-press interception so overlay cannot be dismissed into the blocked app.
 
 ## Phase 5: Realme Pad Sideloading & Device QA
-- [ ] Build signed release APK (`./gradlew assembleRelease`) and verify APK size is under 8 MB.
+- [x] Build signed release APK (`./gradlew assembleRelease`) and verify APK size is under 8 MB.
 - [ ] Transfer APK to Realme Pad and install (enable *Install unknown apps* for Files/Browser).
 - [ ] **One-Time Realme Pad Configuration:**
   - [ ] Download offline English voice pack: *Settings → System → Languages & input → On-device speech recognition → English (India / US)*.

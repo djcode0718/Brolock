@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">TableGuard</string>
     <string name="accessibility_service_label">TableGuard Blocker</string>
-    <string name="accessibility_service_description">Detects blocked apps during active study schedules and protects TableGuard settings from unauthorized changes. Works 100% offline.</string>
+    <string name="accessibility_service_description">Detects blocked apps during active study schedules and protects TableGuard settings from unauthorized changes. Works completely offline.</string>
     <string name="device_admin_label">TableGuard Uninstall Protection</string>
     <string name="device_admin_description">Prevents uninstalling TableGuard without disabling protection in the Brother Only Page.</string>
     <string name="notification_channel_name">TableGuard Protection</string>

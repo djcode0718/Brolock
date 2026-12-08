@@ -202,6 +202,12 @@ class LockOverlayActivity : ComponentActivity() {
                 )
 
                 if (showBrotherPass) {
+                    var bypassDurationMinutes by remember {
+                        mutableStateOf(
+                            repository.adminSettings.value.unblockDurationMinutes
+                                .let { if (it == 30) 30 else 0 }
+                        )
+                    }
                     BrotherPassDialog(
                         title = "Brother Pass Bypass",
                         subtitle = "Enter Brother Pass to unlock $appName immediately.",
@@ -209,11 +215,32 @@ class LockOverlayActivity : ComponentActivity() {
                         onVerify = viewModel::verifyBrotherPass,
                         onSuccess = {
                             showBrotherPass = false
-                            viewModel.bypassWithBrotherPass()
+                            viewModel.bypassWithBrotherPass(
+                                durationMinutesOverride = bypassDurationMinutes
+                            )
                         },
                         onDismiss = {
                             showBrotherPass = false
                             viewModel.startSession()
+                        },
+                        extraContent = {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                BypassDurationChip(
+                                    label = "Until slot ends",
+                                    selected = bypassDurationMinutes == 0,
+                                    onClick = { bypassDurationMinutes = 0 },
+                                    modifier = Modifier.weight(1f)
+                                )
+                                BypassDurationChip(
+                                    label = "30 mins",
+                                    selected = bypassDurationMinutes == 30,
+                                    onClick = { bypassDurationMinutes = 30 },
+                                    modifier = Modifier.weight(1f)
+                                )
+                            }
                         }
                     )
                 }
@@ -243,6 +270,35 @@ class LockOverlayActivity : ComponentActivity() {
 @Composable
 private fun TableGuardThemeWrapper(content: @Composable () -> Unit) {
     com.tableguard.app.ui.theme.TableGuardTheme(content = content)
+}
+
+@Composable
+private fun BypassDurationChip(
+    label: String,
+    selected: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Surface(
+        modifier = modifier.clickable(onClick = onClick),
+        shape = RoundedCornerShape(8.dp),
+        color = if (selected) TextPrimary else BgTrueBlack,
+        border = BorderStroke(1.dp, if (selected) TextPrimary else BorderSubtle),
+        tonalElevation = 0.dp
+    ) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(vertical = 8.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            Text(
+                text = label,
+                style = TableGuardTextStyles.MonoBadge,
+                color = if (selected) BgTrueBlack else TextSecondary
+            )
+        }
+    }
 }
 
 @Composable
