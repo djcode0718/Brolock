@@ -22,4 +22,13 @@ class LockOverlayActivity : ComponentActivity() {
             )
         }
     }
+
+    companion object {
+        const val EXTRA_MODE = "extra_overlay_mode"
+        const val EXTRA_TARGET_PACKAGE = "extra_target_package"
+        const val EXTRA_SLOT_END_MS = "extra_slot_end_ms"
+
+        const val MODE_APP_LOCK = "APP_LOCK"
+        const val MODE_TAMPER_GUARD = "TAMPER_GUARD"
+    }
 }
