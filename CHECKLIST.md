@@ -24,13 +24,13 @@
 - [ ] Implement `GuardDeviceAdminReceiver.kt` for uninstall protection.
 
 ## Phase 3: Fill-in-the-Blanks & Offline STT Engine
-- [ ] Implement `SpeechNumberParser.kt` with homophone mapping (`to/too→2`, `for→4`, `ate→8`, etc.) and word-to-number conversion (`1..90`).
-- [ ] Write unit tests for `SpeechNumberParser` covering messy STT outputs (`"twenty one"`, `"for"`, `"ate"`, `"72"`).
-- [ ] Implement `TableChallengeEngine.kt`:
-  - [ ] 10-row state progression (`×1` to `×10`).
-  - [ ] Retry-missed-rows loop (only re-highlights `INCORRECT` rows after row 10 until all 10 are `CORRECT`).
-  - [ ] Multi-table queue builder (Manual selection and Random without replacement from `3..9`).
-- [ ] Write unit tests for `TableChallengeEngine` (perfect run, 2 missed rows retry pass, multi-table queue completion).
+- [x] Implement `SpeechNumberParser.kt` with homophone mapping (`to/too→2`, `for→4`, `ate→8`, etc.) and word-to-number conversion (`1..90`).
+- [x] Write unit tests for `SpeechNumberParser` covering messy STT outputs (`"twenty one"`, `"for"`, `"ate"`, `"72"`).
+- [x] Implement `TableChallengeEngine.kt`:
+  - [x] 10-row state progression (`×1` to `×10`).
+  - [x] Retry-missed-rows loop (only re-highlights `INCORRECT` rows after row 10 until all 10 are `CORRECT`).
+  - [x] Multi-table queue builder (Manual selection and Random without replacement from `3..9`).
+- [x] Write unit tests for `TableChallengeEngine` (perfect run, 2 missed rows retry pass, multi-table queue completion).
 - [ ] Implement `ChallengeViewModel.kt`:
   - [ ] Integrate native `SpeechRecognizer` with `EXTRA_PREFER_OFFLINE = true` and `EXTRA_PARTIAL_RESULTS = true`.
   - [ ] Implement fast-path immediate commit on exact match + 450ms debounce for non-matching partials.
