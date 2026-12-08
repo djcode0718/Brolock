@@ -14,14 +14,14 @@
 - [x] Implement `GuardRepository.kt` exposing reactive `StateFlow`s for both UI and background service.
 
 ## Phase 2: Blocking Engine & Tamper Guard
-- [ ] Implement `GuardForegroundService.kt` with `IMPORTANCE_MIN` silent notification channel.
-- [ ] Implement `BootReceiver.kt` to restart foreground service on reboot.
-- [ ] Implement `GuardAccessibilityService.kt`:
-  - [ ] Maintain in-memory cache of blocked packages and active slots.
-  - [ ] Detect blocked foreground apps and launch `LockOverlayActivity` in <200ms.
-  - [ ] Respect active `UnlockSessionEntity` records (unlimited for slot vs. timed cap).
-  - [ ] Implement Settings/App Info tamper detection with 2-minute Brother Pass grace window.
-- [ ] Implement `GuardDeviceAdminReceiver.kt` for uninstall protection.
+- [x] Implement `GuardForegroundService.kt` with `IMPORTANCE_MIN` silent notification channel.
+- [x] Implement `BootReceiver.kt` to restart foreground service on reboot.
+- [x] Implement `GuardAccessibilityService.kt`:
+  - [x] Maintain in-memory cache of blocked packages and active slots.
+  - [x] Detect blocked foreground apps and launch `LockOverlayActivity` in <200ms.
+  - [x] Respect active `UnlockSessionEntity` records (unlimited for slot vs. timed cap).
+  - [x] Implement Settings/App Info tamper detection with 2-minute Brother Pass grace window.
+- [x] Implement `GuardDeviceAdminReceiver.kt` for uninstall protection.
 
 ## Phase 3: Fill-in-the-Blanks & Offline STT Engine
 - [x] Implement `SpeechNumberParser.kt` with homophone mapping (`to/too→2`, `for→4`, `ate→8`, etc.) and word-to-number conversion (`1..90`).
