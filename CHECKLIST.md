@@ -7,11 +7,11 @@
 - [x] Configure R8/ProGuard shrinking (`isMinifyEnabled = true`, `isShrinkResources = true`) in `build.gradle.kts` to keep release APK under 8 MB.
 
 ## Phase 1: Data Layer & Security
-- [ ] Implement `SecurityHasher.kt` (PBKDF2WithHmacSHA256 + 16-byte salt + constant-time verify).
-- [ ] Implement `AdminSettingsStore.kt` with Preferences DataStore (default: Manual Table 3, Time Limit OFF, Unblock Duration Unlimited, Settings Guard ON).
-- [ ] Implement Room entities (`BlockedAppEntity`, `ScheduleSlotEntity`, `UnlockSessionEntity`), DAOs, and `AppDatabase`.
-- [ ] Implement `ScheduleEvaluator.kt` with unit tests covering day bitmasks, boundary minutes (`startMin <= now < endMin`), and disabled slots.
-- [ ] Implement `GuardRepository.kt` exposing reactive `StateFlow`s for both UI and background service.
+- [x] Implement `SecurityHasher.kt` (PBKDF2WithHmacSHA256 + 16-byte salt + constant-time verify).
+- [x] Implement `AdminSettingsStore.kt` with Preferences DataStore (default: Manual Table 3, Time Limit OFF, Unblock Duration Unlimited, Settings Guard ON).
+- [x] Implement Room entities (`BlockedAppEntity`, `ScheduleSlotEntity`, `UnlockSessionEntity`), DAOs, and `AppDatabase`.
+- [x] Implement `ScheduleEvaluator.kt` with unit tests covering day bitmasks, boundary minutes (`startMin <= now < endMin`), and disabled slots.
+- [x] Implement `GuardRepository.kt` exposing reactive `StateFlow`s for both UI and background service.
 
 ## Phase 2: Blocking Engine & Tamper Guard
 - [ ] Implement `GuardForegroundService.kt` with `IMPORTANCE_MIN` silent notification channel.
