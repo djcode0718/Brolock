@@ -352,7 +352,7 @@ fun BrotherOnlyScreen(
                                 color = TextPrimary
                             )
                             Text(
-                                text = "Requires Brother Pass to open Accessibility or TableGuard App Info.",
+                                text = "Requires Brother Pass to open Accessibility or Brolock App Info.",
                                 style = TableGuardTextStyles.BodyMuted,
                                 color = TextSecondary
                             )

@@ -158,7 +158,7 @@ class BlockDecisionEngineTest {
     }
 
     @Test
-    fun `tamper guard intercepts TableGuard App Info and Accessibility in Settings`() {
+    fun `tamper guard intercepts Brolock App Info and Accessibility in Settings`() {
         val accessibilityDecision = BlockDecisionEngine.evaluate(
             packageName = "com.android.settings",
             className = "com.android.settings.SubSettings",
@@ -176,7 +176,7 @@ class BlockDecisionEngineTest {
         val realmeAppInfoDecision = BlockDecisionEngine.evaluate(
             packageName = "com.oplus.settings",
             className = "com.android.settings.applications.InstalledAppDetailsTop",
-            windowTextHints = listOf("App info", "TableGuard", "Force stop"),
+            windowTextHints = listOf("App info", "Brolock", "Force stop"),
             blockedPackages = emptySet(),
             scheduleSlots = emptyList(),
             unlockSessions = emptyMap(),

@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "TableGuard"
+rootProject.name = "Brolock"
 include(":app")

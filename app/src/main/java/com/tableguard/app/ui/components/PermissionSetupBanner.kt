@@ -112,7 +112,7 @@ object PermissionChecker {
             )
             putExtra(
                 DevicePolicyManager.EXTRA_ADD_EXPLANATION,
-                "Prevents unauthorized uninstallation of TableGuard on this Realme Pad."
+                "Prevents unauthorized uninstallation of Brolock on this Realme Pad."
             )
         }
     }
@@ -162,7 +162,7 @@ fun PermissionSetupBanner(
                 )
             }
             Text(
-                text = "Grant these offline permissions once so TableGuard works reliably on Realme Pad.",
+                text = "Grant these offline permissions once so Brolock works reliably on Realme Pad.",
                 style = TableGuardTextStyles.BodyMuted,
                 color = TextSecondary
             )

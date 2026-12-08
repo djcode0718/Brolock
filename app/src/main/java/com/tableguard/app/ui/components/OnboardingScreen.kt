@@ -96,7 +96,7 @@ fun OnboardingScreen(
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(
-                    text = "Welcome to TableGuard",
+                    text = "Welcome to Brolock",
                     style = TableGuardTextStyles.ScreenTitle,
                     color = TextPrimary
                 )
@@ -225,7 +225,7 @@ fun OnboardingScreen(
 
                     PermissionActionRow(
                         title = "Accessibility Service",
-                        subtitle = "Enable TableGuard Blocker in Accessibility",
+                        subtitle = "Enable Brolock Blocker in Accessibility",
                         granted = permissionStatus.accessibilityEnabled,
                         onClick = onOpenAccessibility
                     )

@@ -1,4 +1,4 @@
-# TableGuard (Brolock)
+# Brolock
 
 Lightweight, 100% offline-first, true-black Android app blocker built for sideloaded use on a **Realme Pad (10.4", Android 11+ / Realme UI for Pad)**. Enforces scheduled app-blocking windows and unlocks blocked apps via a voice-verified, fill-in-the-blanks multiplication table challenge (tables 3–9).
 
@@ -45,4 +45,4 @@ keyPassword=YOUR_KEY_PASSWORD
    ```bash
    adb install -r app/build/outputs/apk/release/app-release.apk
    ```
-2. Complete the one-time on-device setup from [CHECKLIST.md](CHECKLIST.md) (download offline English speech pack, enable TableGuard Accessibility Service, grant Display Over Other Apps & Microphone, set Battery to Unrestricted, enable Auto-launch, and optionally lock TableGuard in Recents + enable Device Admin).
+2. Complete the one-time on-device setup from [CHECKLIST.md](CHECKLIST.md) (download offline English speech pack, enable Brolock Blocker Accessibility Service, grant Display Over Other Apps & Microphone, set Battery to Unrestricted, enable Auto-launch, and optionally lock Brolock in Recents + enable Device Admin).

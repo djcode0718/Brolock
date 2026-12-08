@@ -254,7 +254,7 @@ private fun HomeTopBar(
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 Text(
-                    text = "TableGuard",
+                    text = "Brolock",
                     style = TableGuardTextStyles.ScreenTitle,
                     color = TextPrimary
                 )

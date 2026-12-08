@@ -13,7 +13,7 @@ import android.content.Intent
 class GuardDeviceAdminReceiver : DeviceAdminReceiver() {
 
     override fun onDisableRequested(context: Context, intent: Intent): CharSequence {
-        return "Disable uninstall protection from the Brother Only Page in TableGuard."
+        return "Disable uninstall protection from the Brother Only Page in Brolock."
     }
 
     companion object {

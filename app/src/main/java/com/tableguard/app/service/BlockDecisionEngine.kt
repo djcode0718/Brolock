@@ -21,7 +21,7 @@ sealed interface BlockDecision {
  */
 object BlockDecisionEngine {
 
-    const val DEFAULT_SELF_PACKAGE = "com.tableguard.app"
+    const val DEFAULT_SELF_PACKAGE = "com.brolock.app"
     private const val SYSTEM_UI_PACKAGE = "com.android.systemui"
 
     val SETTINGS_PACKAGES: Set<String> = setOf(
@@ -42,8 +42,8 @@ object BlockDecisionEngine {
     )
 
     private val SENSITIVE_TEXT_KEYWORDS = listOf(
-        "tableguard",
-        "com.tableguard.app",
+        "brolock",
+        "com.brolock.app",
         "accessibility",
         "app info",
         "device admin"

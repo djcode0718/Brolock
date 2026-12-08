@@ -574,7 +574,7 @@ private fun TamperGuardScreen(
                     color = TextPrimary
                 )
                 Text(
-                    text = "Brother Pass is required to access TableGuard settings or Accessibility.",
+                    text = "Brother Pass is required to access Brolock settings or Accessibility.",
                     style = TableGuardTextStyles.BodyMuted,
                     color = TextSecondary
                 )
