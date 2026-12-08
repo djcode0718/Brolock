@@ -39,13 +39,13 @@
   - [ ] Wire optional per-table countdown timer (resets current table on timeout).
 
 ## Phase 4: True-Black UI & Tablet Layout
-- [ ] Implement `Color.kt`, `Type.kt` (with `tnum`), and `Theme.kt` strictly enforcing true black (`#000000`) and zero shadows/blurs.
-- [ ] Build First-Time Setup screen (create initial Brother Pass + guided permission checklist).
-- [ ] Build `HomeScreen.kt`:
-  - [ ] Top bar with live status dot and **Brother Only** button.
-  - [ ] Apps tab with search, cached icons, and active-slot edit lock (removing app during active slot triggers Brother Pass).
-  - [ ] Schedules tab with add/edit dialog, day pills, and active-slot edit lock (disabling/editing/deleting active slot triggers Brother Pass).
-- [ ] Build `BrotherOnlyScreen.kt` (Manual/Random tables, Time Limit toggle + presets, Unblock Duration presets, Tamper toggles, Change Brother Pass).
+- [x] Implement `Color.kt`, `Type.kt` (with `tnum`), and `Theme.kt` strictly enforcing true black (`#000000`) and zero shadows/blurs.
+- [x] Build First-Time Setup screen (create initial Brother Pass + guided permission checklist).
+- [x] Build `HomeScreen.kt`:
+  - [x] Top bar with live status dot and **Brother Only** button.
+  - [x] Apps tab with search, cached icons, and active-slot edit lock (removing app during active slot triggers Brother Pass).
+  - [x] Schedules tab with add/edit dialog, day pills, and active-slot edit lock (disabling/editing/deleting active slot triggers Brother Pass).
+- [x] Build `BrotherOnlyScreen.kt` (Manual/Random tables, Time Limit toggle + presets, Unblock Duration presets, Tamper toggles, Change Brother Pass).
 - [ ] Build `LockOverlayActivity.kt` & `TableGridView.kt`:
   - [ ] 1-column layout in portrait, auto 2-column × 5-row layout in compact landscape (no scrolling).
   - [ ] Clear row states (`ACTIVE` white border, `PENDING` dimmed, `CORRECT` green, `INCORRECT` red).
