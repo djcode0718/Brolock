@@ -31,12 +31,12 @@
   - [x] Retry-missed-rows loop (only re-highlights `INCORRECT` rows after row 10 until all 10 are `CORRECT`).
   - [x] Multi-table queue builder (Manual selection and Random without replacement from `3..9`).
 - [x] Write unit tests for `TableChallengeEngine` (perfect run, 2 missed rows retry pass, multi-table queue completion).
-- [ ] Implement `ChallengeViewModel.kt`:
-  - [ ] Integrate native `SpeechRecognizer` with `EXTRA_PREFER_OFFLINE = true` and `EXTRA_PARTIAL_RESULTS = true`.
-  - [ ] Implement fast-path immediate commit on exact match + 450ms debounce for non-matching partials.
-  - [ ] Auto-restart recognizer seamlessly on `onResults` and recoverable `onError` codes.
-  - [ ] Add 250ms post-advance cooldown to prevent stale utterance bleed into the next row.
-  - [ ] Wire optional per-table countdown timer (resets current table on timeout).
+- [x] Implement `ChallengeViewModel.kt`:
+  - [x] Integrate native `SpeechRecognizer` with `EXTRA_PREFER_OFFLINE = true` and `EXTRA_PARTIAL_RESULTS = true`.
+  - [x] Implement fast-path immediate commit on exact match + 450ms debounce for non-matching partials.
+  - [x] Auto-restart recognizer seamlessly on `onResults` and recoverable `onError` codes.
+  - [x] Add 250ms post-advance cooldown to prevent stale utterance bleed into the next row.
+  - [x] Wire optional per-table countdown timer (resets current table on timeout).
 
 ## Phase 4: True-Black UI & Tablet Layout
 - [x] Implement `Color.kt`, `Type.kt` (with `tnum`), and `Theme.kt` strictly enforcing true black (`#000000`) and zero shadows/blurs.
@@ -46,12 +46,12 @@
   - [x] Apps tab with search, cached icons, and active-slot edit lock (removing app during active slot triggers Brother Pass).
   - [x] Schedules tab with add/edit dialog, day pills, and active-slot edit lock (disabling/editing/deleting active slot triggers Brother Pass).
 - [x] Build `BrotherOnlyScreen.kt` (Manual/Random tables, Time Limit toggle + presets, Unblock Duration presets, Tamper toggles, Change Brother Pass).
-- [ ] Build `LockOverlayActivity.kt` & `TableGridView.kt`:
-  - [ ] 1-column layout in portrait, auto 2-column × 5-row layout in compact landscape (no scrolling).
-  - [ ] Clear row states (`ACTIVE` white border, `PENDING` dimmed, `CORRECT` green, `INCORRECT` red).
-  - [ ] Retry banner when looping missed rows.
-  - [ ] **Brother Pass** bypass button + `TAMPER_GUARD` mode for Settings interception.
-  - [ ] Back-press interception so overlay cannot be dismissed into the blocked app.
+- [x] Build `LockOverlayActivity.kt` & `TableGridView.kt`:
+  - [x] 1-column layout in portrait, auto 2-column × 5-row layout in compact landscape (no scrolling).
+  - [x] Clear row states (`ACTIVE` white border, `PENDING` dimmed, `CORRECT` green, `INCORRECT` red).
+  - [x] Retry banner when looping missed rows.
+  - [x] **Brother Pass** bypass button + `TAMPER_GUARD` mode for Settings interception.
+  - [x] Back-press interception so overlay cannot be dismissed into the blocked app.
 
 ## Phase 5: Realme Pad Sideloading & Device QA
 - [ ] Build signed release APK (`./gradlew assembleRelease`) and verify APK size is under 8 MB.
